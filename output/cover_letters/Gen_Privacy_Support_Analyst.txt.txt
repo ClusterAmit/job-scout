@@ -3,7 +3,7 @@ TIER: Startup
 LINK: https://in.linkedin.com/jobs/view/privacy-support-analyst-at-gen-4459944943
 MATCH SCORE: 55%
 SOURCE: LinkedIn (Tech Startup)
-POSTED: 21 hours ago
+POSTED: 9 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at Gen,
