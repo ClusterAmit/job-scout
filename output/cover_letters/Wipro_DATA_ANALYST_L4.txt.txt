@@ -3,7 +3,7 @@ TIER: Tier 2
 LINK: https://in.linkedin.com/jobs/view/data-analyst-l4-at-wipro-4496050643
 MATCH SCORE: 65%
 SOURCE: LinkedIn (Hyderabad)
-POSTED: 12 hours ago
+POSTED: 21 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at Wipro,
