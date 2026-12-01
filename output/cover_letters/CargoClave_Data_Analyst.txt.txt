@@ -3,7 +3,7 @@ TIER: Startup
 LINK: https://in.linkedin.com/jobs/view/data-analyst-at-cargoclave-4495376364
 MATCH SCORE: 75%
 SOURCE: LinkedIn (Tech Startup)
-POSTED: 7 hours ago
+POSTED: 23 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at CargoClave,
