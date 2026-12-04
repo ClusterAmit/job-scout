@@ -3,7 +3,7 @@ TIER: Startup
 LINK: https://in.linkedin.com/jobs/view/business-analyst-at-scikiq-4498513179
 MATCH SCORE: 75%
 SOURCE: LinkedIn (Tech Startup)
-POSTED: 18 minutes ago
+POSTED: 9 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at SCIKIQ,

@@ -1,9 +1,9 @@
 JOB: Business Analyst / Product Owner at Omnifi (Greater Kolkata Area)
-TIER: Tier 3
+TIER: Startup
 LINK: https://in.linkedin.com/jobs/view/business-analyst-product-owner-at-omnifi-4497381082
-MATCH SCORE: 60%
-SOURCE: LinkedIn (Kolkata)
-POSTED: 7 hours ago
+MATCH SCORE: 80%
+SOURCE: LinkedIn (Tech Startup)
+POSTED: 17 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at Omnifi,
