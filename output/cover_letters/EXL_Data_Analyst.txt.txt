@@ -3,7 +3,7 @@ TIER: Tier 1
 LINK: https://in.linkedin.com/jobs/view/data-analyst-at-exl-4446727273
 MATCH SCORE: 70%
 SOURCE: LinkedIn (India)
-POSTED: 22 hours ago
+POSTED: 9 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at EXL,
