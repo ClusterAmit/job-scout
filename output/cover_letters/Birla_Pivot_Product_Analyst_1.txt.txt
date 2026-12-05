@@ -3,7 +3,7 @@ TIER: Startup
 LINK: https://in.linkedin.com/jobs/view/product-analyst-1-at-birla-pivot-4498523471
 MATCH SCORE: 50%
 SOURCE: LinkedIn (Tech Startup)
-POSTED: 59 minutes ago
+POSTED: 9 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at Birla Pivot,

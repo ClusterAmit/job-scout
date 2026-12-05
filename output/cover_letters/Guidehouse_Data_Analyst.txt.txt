@@ -3,7 +3,7 @@ TIER: Tier 3
 LINK: https://in.linkedin.com/jobs/view/data-analyst-at-guidehouse-4498525491
 MATCH SCORE: 60%
 SOURCE: LinkedIn (India)
-POSTED: 6 hours ago
+POSTED: 15 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at Guidehouse,

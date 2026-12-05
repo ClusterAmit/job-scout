@@ -1,9 +1,9 @@
 JOB: Associate, CoE Analytics at Vena Group (Greater Bengaluru Area)
-TIER: Tier 3
+TIER: Startup
 LINK: https://in.linkedin.com/jobs/view/associate-coe-analytics-at-vena-group-4418727837
-MATCH SCORE: 45%
-SOURCE: LinkedIn (India)
-POSTED: 2 hours ago
+MATCH SCORE: 65%
+SOURCE: LinkedIn (Tech Startup)
+POSTED: 11 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at Vena Group,
