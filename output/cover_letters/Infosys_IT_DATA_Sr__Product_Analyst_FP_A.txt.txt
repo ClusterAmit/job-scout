@@ -3,7 +3,7 @@ TIER: Tier 2
 LINK: https://in.linkedin.com/jobs/view/it-data-sr-product-analyst-fp-a-at-infosys-4472549807
 MATCH SCORE: 40%
 SOURCE: LinkedIn (Hyderabad)
-POSTED: 10 hours ago
+POSTED: 23 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at Infosys,

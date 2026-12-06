@@ -1,9 +1,9 @@
 JOB: Business Analyst-Data Insights, Translation Services Operations at Amazon (Hyderabad, Telangana, India)
 TIER: Tier 1
 LINK: https://in.linkedin.com/jobs/view/business-analyst-data-insights-translation-services-operations-at-amazon-4455935218
-MATCH SCORE: 75%
-SOURCE: LinkedIn (Hyderabad)
-POSTED: 9 hours ago
+MATCH SCORE: 85%
+SOURCE: LinkedIn (Tech Startup)
+POSTED: 23 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at Amazon,
