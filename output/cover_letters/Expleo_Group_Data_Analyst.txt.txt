@@ -3,7 +3,7 @@ TIER: Startup
 LINK: https://in.linkedin.com/jobs/view/data-analyst-at-expleo-group-4496890658
 MATCH SCORE: 75%
 SOURCE: LinkedIn (Tech Startup)
-POSTED: 13 hours ago
+POSTED: 21 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at Expleo Group,

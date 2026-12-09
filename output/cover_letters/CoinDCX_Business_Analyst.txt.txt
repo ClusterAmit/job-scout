@@ -3,7 +3,7 @@ TIER: Startup
 LINK: https://in.linkedin.com/jobs/view/business-analyst-at-coindcx-4490715320
 MATCH SCORE: 75%
 SOURCE: LinkedIn (Tech Startup)
-POSTED: 11 hours ago
+POSTED: 20 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at CoinDCX,
