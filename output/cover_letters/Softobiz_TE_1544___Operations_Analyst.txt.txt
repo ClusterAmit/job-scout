@@ -3,7 +3,7 @@ TIER: Startup
 LINK: https://in.linkedin.com/jobs/view/te-1544-operations-analyst-at-softobiz-4501338385
 MATCH SCORE: 55%
 SOURCE: LinkedIn (Tech Startup)
-POSTED: 25 minutes ago
+POSTED: 21 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at Softobiz,
