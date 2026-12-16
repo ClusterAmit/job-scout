@@ -1,9 +1,9 @@
 JOB: Associate IS Business Analyst at Amgen (Hyderabad, Telangana, India)
-TIER: Startup
+TIER: Tier 3
 LINK: https://in.linkedin.com/jobs/view/associate-is-business-analyst-at-amgen-4480573011
-MATCH SCORE: 95%
-SOURCE: LinkedIn (Tech Startup)
-POSTED: 20 hours ago
+MATCH SCORE: 75%
+SOURCE: LinkedIn (India)
+POSTED: 8 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at Amgen,
