@@ -3,7 +3,7 @@ TIER: Startup
 LINK: https://in.linkedin.com/jobs/view/data-product-analyst-at-scoutit-4501472143
 MATCH SCORE: 55%
 SOURCE: LinkedIn (Tech Startup)
-POSTED: 1 hour ago
+POSTED: 21 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at Scoutit,
