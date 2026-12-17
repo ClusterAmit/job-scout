@@ -3,7 +3,7 @@ TIER: Startup
 LINK: https://in.linkedin.com/jobs/view/cx-product-operations-analyst-at-ethos-4503258053
 MATCH SCORE: 50%
 SOURCE: LinkedIn (Tech Startup)
-POSTED: 48 minutes ago
+POSTED: 7 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at Ethos,
