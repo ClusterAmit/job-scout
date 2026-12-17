@@ -3,7 +3,7 @@ TIER: Startup
 LINK: https://in.linkedin.com/jobs/view/marketing-operations-analyst-at-simplismart-4502313424
 MATCH SCORE: 50%
 SOURCE: LinkedIn (Tech Startup)
-POSTED: 1 hour ago
+POSTED: 9 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at Simplismart,
