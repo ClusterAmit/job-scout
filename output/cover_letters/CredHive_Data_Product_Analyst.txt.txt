@@ -3,7 +3,7 @@ TIER: Startup
 LINK: https://in.linkedin.com/jobs/view/data-product-analyst-at-credhive-4503465344
 MATCH SCORE: 50%
 SOURCE: LinkedIn (Tech Startup)
-POSTED: 4 minutes ago
+POSTED: 9 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at CredHive,
