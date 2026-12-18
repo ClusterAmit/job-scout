@@ -1,9 +1,9 @@
 JOB: Data Analyst at Paisabazaar (Gurugram, Haryana, India)
-TIER: Tier 3
-LINK: https://in.linkedin.com/jobs/view/data-analyst-at-paisabazaar-4497965818
-MATCH SCORE: 55%
-SOURCE: LinkedIn (India)
-POSTED: 11 hours ago
+TIER: Startup
+LINK: https://in.linkedin.com/jobs/view/data-analyst-at-paisabazaar-4503942482
+MATCH SCORE: 75%
+SOURCE: LinkedIn (Tech Startup)
+POSTED: 14 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at Paisabazaar,

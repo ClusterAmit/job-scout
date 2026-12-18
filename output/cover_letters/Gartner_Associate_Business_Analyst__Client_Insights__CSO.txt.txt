@@ -3,7 +3,7 @@ TIER: Tier 1
 LINK: https://in.linkedin.com/jobs/view/associate-business-analyst-client-insights-cso-at-gartner-4502476823
 MATCH SCORE: 85%
 SOURCE: LinkedIn (India)
-POSTED: 10 hours ago
+POSTED: 20 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at Gartner,

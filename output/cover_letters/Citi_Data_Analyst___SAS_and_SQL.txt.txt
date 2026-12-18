@@ -1,9 +1,9 @@
-JOB: Data Analyst - SAS and SQL at Citi (Gurgaon, Haryana, India)
+JOB: Data Analyst - SAS and SQL at Citi (Bengaluru, Karnataka, India)
 TIER: Tier 1
-LINK: https://in.linkedin.com/jobs/view/data-analyst-sas-and-sql-at-citi-4498665167
+LINK: https://in.linkedin.com/jobs/view/data-analyst-sas-and-sql-at-citi-4502482658
 MATCH SCORE: 75%
 SOURCE: LinkedIn (India)
-POSTED: 21 hours ago
+POSTED: 20 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at Citi,
