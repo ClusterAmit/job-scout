@@ -1,9 +1,9 @@
 JOB: Data Analyst at Whipl (India)
-TIER: Tier 3
+TIER: Startup
 LINK: https://in.linkedin.com/jobs/view/data-analyst-at-whipl-4502414615
-MATCH SCORE: 55%
-SOURCE: LinkedIn (India)
-POSTED: 9 minutes ago
+MATCH SCORE: 75%
+SOURCE: LinkedIn (Tech Startup)
+POSTED: 9 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at Whipl,

@@ -3,7 +3,7 @@ TIER: Tier 1
 LINK: https://in.linkedin.com/jobs/view/analyst-data-analytics-at-american-express-4502415409
 MATCH SCORE: 45%
 SOURCE: LinkedIn (India)
-POSTED: 6 hours ago
+POSTED: 15 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at American Express,
