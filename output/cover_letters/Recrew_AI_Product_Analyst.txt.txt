@@ -3,7 +3,7 @@ TIER: Startup
 LINK: https://in.linkedin.com/jobs/view/product-analyst-at-recrew-ai-4493619097
 MATCH SCORE: 50%
 SOURCE: LinkedIn (Tech Startup)
-POSTED: 14 hours ago
+POSTED: 19 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at Recrew AI,

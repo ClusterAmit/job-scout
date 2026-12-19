@@ -3,7 +3,7 @@ TIER: Tier 3
 LINK: https://in.linkedin.com/jobs/view/data-analyst-i-operations-at-signant-health-4504138400
 MATCH SCORE: 60%
 SOURCE: LinkedIn (India)
-POSTED: 1 hour ago
+POSTED: 6 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at Signant Health,

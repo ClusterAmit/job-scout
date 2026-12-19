@@ -3,7 +3,7 @@ TIER: Startup
 LINK: https://in.linkedin.com/jobs/view/in-project-management-operations-analyst-at-benchmark-gensuite%C2%AE-4440245490
 MATCH SCORE: 50%
 SOURCE: LinkedIn (Tech Startup)
-POSTED: 9 hours ago
+POSTED: 14 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at Benchmark Gensuite®,
