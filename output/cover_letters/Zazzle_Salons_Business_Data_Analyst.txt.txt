@@ -1,9 +1,9 @@
 JOB: Business Data Analyst at Zazzle Salons (Chennai, Tamil Nadu, India)
-TIER: Tier 3
+TIER: Startup
 LINK: https://in.linkedin.com/jobs/view/business-data-analyst-at-zazzle-salons-4503372208
-MATCH SCORE: 60%
-SOURCE: LinkedIn (Chennai)
-POSTED: 10 hours ago
+MATCH SCORE: 80%
+SOURCE: LinkedIn (Tech Startup)
+POSTED: 20 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at Zazzle Salons,
