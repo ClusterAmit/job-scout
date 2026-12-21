@@ -1,8 +1,8 @@
 JOB: Data Analyst - Cloud (Development Engineering)- Husky (India),Chennai at Husky Technologies (Chennai, Tamil Nadu, India)
-TIER: Startup
-LINK: https://in.linkedin.com/jobs/view/data-analyst-cloud-development-engineering-husky-india-chennai-at-husky-technologies-4503652032
-MATCH SCORE: 80%
-SOURCE: LinkedIn (Tech Startup)
+TIER: Tier 3
+LINK: https://in.linkedin.com/jobs/view/data-analyst-cloud-development-engineering-husky-india-chennai-at-husky-technologies-4504050368
+MATCH SCORE: 60%
+SOURCE: LinkedIn (Chennai)
 POSTED: 5 hours ago
 
 --- COVER LETTER ---
