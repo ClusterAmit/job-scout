@@ -3,7 +3,7 @@ TIER: Startup
 LINK: https://in.linkedin.com/jobs/view/data-analyst-at-r-insights-research-company-4504529644
 MATCH SCORE: 75%
 SOURCE: LinkedIn (Tech Startup)
-POSTED: 5 minutes ago
+POSTED: 5 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at R-Insights Research Company,

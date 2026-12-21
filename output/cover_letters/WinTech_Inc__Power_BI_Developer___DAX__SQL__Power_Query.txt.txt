@@ -3,7 +3,7 @@ TIER: Tier 3
 LINK: https://in.linkedin.com/jobs/view/power-bi-developer-dax-sql-power-query-at-wintech-inc-4503397689
 MATCH SCORE: 50%
 SOURCE: LinkedIn (Chennai)
-POSTED: 11 hours ago
+POSTED: 16 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at WinTech Inc.,
