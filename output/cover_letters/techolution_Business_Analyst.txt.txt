@@ -3,7 +3,7 @@ TIER: Startup
 LINK: https://in.linkedin.com/jobs/view/business-analyst-at-techolution-4502973131
 MATCH SCORE: 75%
 SOURCE: LinkedIn (Tech Startup)
-POSTED: 17 hours ago
+POSTED: 5 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at techolution,
