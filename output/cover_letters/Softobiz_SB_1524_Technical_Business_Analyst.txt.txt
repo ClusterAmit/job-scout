@@ -1,9 +1,9 @@
 JOB: SB 1524 Technical Business Analyst at Softobiz (Kochi, Kerala, India)
-TIER: Tier 3
+TIER: Startup
 LINK: https://in.linkedin.com/jobs/view/sb-1524-technical-business-analyst-at-softobiz-4505105243
-MATCH SCORE: 60%
-SOURCE: LinkedIn (Kochi)
-POSTED: 6 minutes ago
+MATCH SCORE: 80%
+SOURCE: LinkedIn (Tech Startup)
+POSTED: 12 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at Softobiz,

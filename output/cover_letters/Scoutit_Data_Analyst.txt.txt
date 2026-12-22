@@ -1,9 +1,9 @@
 JOB: Data Analyst at Scoutit (Delhi, India)
-TIER: Startup
-LINK: https://in.linkedin.com/jobs/view/data-analyst-at-scoutit-4503640880
-MATCH SCORE: 75%
-SOURCE: LinkedIn (Tech Startup)
-POSTED: 15 hours ago
+TIER: Tier 3
+LINK: https://in.linkedin.com/jobs/view/data-analyst-at-scoutit-4504403175
+MATCH SCORE: 55%
+SOURCE: LinkedIn (India)
+POSTED: 9 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at Scoutit,
