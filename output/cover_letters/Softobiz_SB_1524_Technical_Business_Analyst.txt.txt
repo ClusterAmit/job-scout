@@ -3,7 +3,7 @@ TIER: Startup
 LINK: https://in.linkedin.com/jobs/view/sb-1524-technical-business-analyst-at-softobiz-4505105243
 MATCH SCORE: 80%
 SOURCE: LinkedIn (Tech Startup)
-POSTED: 12 hours ago
+POSTED: 22 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at Softobiz,

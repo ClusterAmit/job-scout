@@ -3,7 +3,7 @@ TIER: Startup
 LINK: https://in.linkedin.com/jobs/view/digital-business-analyst-with-product-owner-at-sonata-software-4503735921
 MATCH SCORE: 75%
 SOURCE: LinkedIn (Tech Startup)
-POSTED: 1 hour ago
+POSTED: 11 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at Sonata Software,

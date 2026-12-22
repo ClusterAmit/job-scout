@@ -3,7 +3,7 @@ TIER: Tier 1
 LINK: https://in.linkedin.com/jobs/view/data-analyst-at-natwest-group-4504842219
 MATCH SCORE: 75%
 SOURCE: LinkedIn (India)
-POSTED: 11 hours ago
+POSTED: 21 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at NatWest Group,
