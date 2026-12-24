@@ -3,7 +3,7 @@ TIER: Tier 2
 LINK: https://in.linkedin.com/jobs/view/ai-analyst-at-persistent-systems-4504629846
 MATCH SCORE: 40%
 SOURCE: LinkedIn (Hyderabad)
-POSTED: 16 hours ago
+POSTED: 21 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at Persistent Systems,
