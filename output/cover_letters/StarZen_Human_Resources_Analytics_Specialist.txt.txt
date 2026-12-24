@@ -3,7 +3,7 @@ TIER: Startup
 LINK: https://in.linkedin.com/jobs/view/human-resources-analytics-specialist-at-starzen-4505945483
 MATCH SCORE: 50%
 SOURCE: LinkedIn (Tech Startup)
-POSTED: 12 hours ago
+POSTED: 21 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at StarZen,
