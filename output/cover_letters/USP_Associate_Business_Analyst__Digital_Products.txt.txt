@@ -1,9 +1,9 @@
 JOB: Associate Business Analyst, Digital Products at USP (Hyderabad, Telangana, India)
-TIER: Startup
+TIER: Tier 3
 LINK: https://in.linkedin.com/jobs/view/associate-business-analyst-digital-products-at-usp-4498195789
-MATCH SCORE: 95%
-SOURCE: LinkedIn (Tech Startup)
-POSTED: 1 hour ago
+MATCH SCORE: 75%
+SOURCE: LinkedIn (India)
+POSTED: 10 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at USP,

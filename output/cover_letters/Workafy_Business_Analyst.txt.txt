@@ -1,9 +1,9 @@
 JOB: Business Analyst at Workafy (India)
-TIER: Startup
+TIER: Tier 3
 LINK: https://in.linkedin.com/jobs/view/business-analyst-at-workafy-4505210947
-MATCH SCORE: 75%
-SOURCE: LinkedIn (Tech Startup)
-POSTED: 10 hours ago
+MATCH SCORE: 55%
+SOURCE: LinkedIn (India)
+POSTED: 20 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at Workafy,
