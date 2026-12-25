@@ -3,7 +3,7 @@ TIER: Startup
 LINK: https://in.linkedin.com/jobs/view/associate-business-analyst-digital-products-at-usp-4498195789
 MATCH SCORE: 95%
 SOURCE: LinkedIn (Tech Startup)
-POSTED: 12 hours ago
+POSTED: 1 hour ago
 
 --- COVER LETTER ---
 Dear Hiring Team at USP,

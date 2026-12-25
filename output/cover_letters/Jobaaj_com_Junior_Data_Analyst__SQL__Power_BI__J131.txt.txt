@@ -3,7 +3,7 @@ TIER: Tier 3
 LINK: https://in.linkedin.com/jobs/view/junior-data-analyst-sql-power-bi-j131-at-jobaaj-com-4505210009
 MATCH SCORE: 80%
 SOURCE: LinkedIn (India)
-POSTED: 11 hours ago
+POSTED: 20 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at Jobaaj.com,

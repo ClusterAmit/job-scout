@@ -1,9 +1,9 @@
 JOB: AI & Data Business Analyst at IntouchCX (Hyderabad, Telangana, India)
-TIER: Tier 3
+TIER: Startup
 LINK: https://in.linkedin.com/jobs/view/ai-data-business-analyst-at-intouchcx-4504993326
-MATCH SCORE: 60%
-SOURCE: LinkedIn (Hyderabad)
-POSTED: 14 hours ago
+MATCH SCORE: 80%
+SOURCE: LinkedIn (Tech Startup)
+POSTED: 23 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at IntouchCX,
