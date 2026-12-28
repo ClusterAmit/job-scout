@@ -1,9 +1,9 @@
 JOB: Data Analyst/Developer (VBA, Power Query, Power BI, Python) at Qnity (Hyderabad, Telangana, India)
 TIER: Tier 3
-LINK: https://in.linkedin.com/jobs/view/data-analyst-developer-vba-power-query-power-bi-python-at-qnity-4485678722
+LINK: https://in.linkedin.com/jobs/view/data-analyst-developer-vba-power-query-power-bi-python-at-qnity-4506688745
 MATCH SCORE: 70%
 SOURCE: LinkedIn (Hyderabad)
-POSTED: 20 hours ago
+POSTED: 1 hour ago
 
 --- COVER LETTER ---
 Dear Hiring Team at Qnity,
