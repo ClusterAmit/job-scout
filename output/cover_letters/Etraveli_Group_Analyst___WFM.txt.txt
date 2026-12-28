@@ -3,7 +3,7 @@ TIER: Startup
 LINK: https://in.linkedin.com/jobs/view/analyst-wfm-at-etraveli-group-4474383723
 MATCH SCORE: 50%
 SOURCE: LinkedIn (Tech Startup)
-POSTED: 5 hours ago
+POSTED: 11 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at Etraveli Group,
