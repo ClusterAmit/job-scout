@@ -1,9 +1,9 @@
 JOB: Technical Business Analyst at Point Perfect Technology Solutions (Coimbatore, Tamil Nadu, India)
-TIER: Startup
+TIER: Tier 3
 LINK: https://in.linkedin.com/jobs/view/technical-business-analyst-at-point-perfect-technology-solutions-4505556374
-MATCH SCORE: 80%
-SOURCE: LinkedIn (Tech Startup)
-POSTED: 2 hours ago
+MATCH SCORE: 60%
+SOURCE: LinkedIn (Coimbatore)
+POSTED: 15 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at Point Perfect Technology Solutions,
