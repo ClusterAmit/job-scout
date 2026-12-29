@@ -1,8 +1,8 @@
-JOB: Business Analyst at Artech (Hyderabad, Telangana, India)
-TIER: Tier 3
-LINK: https://in.linkedin.com/jobs/view/business-analyst-at-artech-4489555077
-MATCH SCORE: 60%
-SOURCE: LinkedIn (Hyderabad)
+JOB: Business Analyst at Artech (Bengaluru, Karnataka, India)
+TIER: Startup
+LINK: https://in.linkedin.com/jobs/view/business-analyst-at-artech-4505828934
+MATCH SCORE: 75%
+SOURCE: LinkedIn (Tech Startup)
 POSTED: 17 hours ago
 
 --- COVER LETTER ---
