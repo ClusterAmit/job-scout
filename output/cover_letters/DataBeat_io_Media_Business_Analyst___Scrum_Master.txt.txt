@@ -3,7 +3,7 @@ TIER: Startup
 LINK: https://in.linkedin.com/jobs/view/business-analyst-scrum-master-at-databeat-io-media-4506824393
 MATCH SCORE: 85%
 SOURCE: LinkedIn (Tech Startup)
-POSTED: 7 hours ago
+POSTED: 18 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at DataBeat.io Media,

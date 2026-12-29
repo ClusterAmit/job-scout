@@ -3,7 +3,7 @@ TIER: Startup
 LINK: https://in.linkedin.com/jobs/view/product-and-data-analyst-at-stockgro-4506807574
 MATCH SCORE: 75%
 SOURCE: LinkedIn (Tech Startup)
-POSTED: 10 hours ago
+POSTED: 21 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at StockGro,
