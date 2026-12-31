@@ -1,9 +1,9 @@
 JOB: Associate Data Analyst – Looker, PowerBI, DAX, SQL, Python, R, SSAS, C#, .NET, GCP at UPS (Chennai, Tamil Nadu, India)
 TIER: Tier 3
-LINK: https://in.linkedin.com/jobs/view/associate-data-analyst-%E2%80%93-looker-powerbi-dax-sql-python-r-ssas-c%23-net-gcp-at-ups-4323124523
+LINK: https://in.linkedin.com/jobs/view/associate-data-analyst-%E2%80%93-looker-powerbi-dax-sql-python-r-ssas-c%23-net-gcp-at-ups-4323144478
 MATCH SCORE: 90%
 SOURCE: LinkedIn (Chennai)
-POSTED: 7 hours ago
+POSTED: 21 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at UPS,
