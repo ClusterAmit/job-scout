@@ -1,9 +1,9 @@
 JOB: E-commerce Consultant - Business Analyst at SIONIQ (Hyderabad, Telangana, India)
-TIER: Startup
+TIER: Tier 3
 LINK: https://in.linkedin.com/jobs/view/e-commerce-consultant-business-analyst-at-sioniq-4506725345
-MATCH SCORE: 80%
-SOURCE: LinkedIn (Tech Startup)
-POSTED: 13 hours ago
+MATCH SCORE: 60%
+SOURCE: LinkedIn (India)
+POSTED: 22 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at SIONIQ,
