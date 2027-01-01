@@ -3,7 +3,7 @@ TIER: Startup
 LINK: https://in.linkedin.com/jobs/view/analyst-%E2%80%93-platform-operations-at-kapture-cx-4500815592
 MATCH SCORE: 50%
 SOURCE: LinkedIn (Tech Startup)
-POSTED: 29 minutes ago
+POSTED: 10 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at Kapture CX,
