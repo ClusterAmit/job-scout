@@ -3,7 +3,7 @@ TIER: Startup
 LINK: https://in.linkedin.com/jobs/view/program-management-associate-analyst-at-technoserve-4505767160
 MATCH SCORE: 65%
 SOURCE: LinkedIn (Tech Startup)
-POSTED: 3 hours ago
+POSTED: 7 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at TechnoServe,
