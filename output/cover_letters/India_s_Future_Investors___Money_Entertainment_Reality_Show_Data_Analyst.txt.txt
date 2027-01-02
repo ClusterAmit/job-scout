@@ -1,9 +1,9 @@
 JOB: Data Analyst at India's Future Investors - Money Entertainment Reality Show (India)
-TIER: Startup
-LINK: https://in.linkedin.com/jobs/view/data-analyst-at-india-s-future-investors-money-entertainment-reality-show-4501257323
-MATCH SCORE: 75%
-SOURCE: LinkedIn (Tech Startup)
-POSTED: 18 hours ago
+TIER: Tier 3
+LINK: https://in.linkedin.com/jobs/view/data-analyst-at-india-s-future-investors-money-entertainment-reality-show-4507135106
+MATCH SCORE: 55%
+SOURCE: LinkedIn (India)
+POSTED: 4 hours ago
 
 --- COVER LETTER ---
 Dear Hiring Team at India's Future Investors - Money Entertainment Reality Show,
